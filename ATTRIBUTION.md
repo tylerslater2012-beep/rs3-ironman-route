@@ -1,0 +1,1 @@
+Sources: RuneScape Wiki (https://runescape.wiki, CC BY-NC-SA 3.0), RSGoals (https://rs3.rsgoals.com), The RS Guide / RS Guy progression guide (https://thersguide.com) used as references. See in-app tabs for per-item attribution.
